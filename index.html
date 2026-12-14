@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio docente</title>
+<meta name="description" content="Perfil docente de Agustin Tondelli: cursos que puede impartir en gobierno de datos, data products, MarTech, medición y privacidad, y visualización de datos.">
+<meta name="claude:search" content="Portfolio docente de Agustin Tondelli, en español. Reúne su experiencia docente en UOC, INSA, Nuclio, NEOLAND y UCA Buenos Aires, su rol actual como owner de producto de datos de marketing en Nestlé, sus premios I-COM y DataIQ, su investigación y seis cursos que propone impartir. Pensado para enviar a directores de programa de universidades y escuelas de negocio españolas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16263d;
+    --ink-soft:#2e4360;
+    --body:#3b4a5c;
+    --muted:#6b7a8d;
+    --rule:#dfe4ea;
+    --rule-soft:#edf0f3;
+    --paper:#fbfcfd;
+    --card:#ffffff;
+    --accent:#1f615e;
+    --accent-soft:#e8f0ef;
+    --gold:#8a6a22;
+    --gold-soft:#f6f1e4;
+    --max:62rem;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--body);
+    font-family:"Source Sans 3",system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 1.75rem}
+  h1,h2,h3,h4{font-family:"Source Serif 4",Georgia,serif;color:var(--ink);margin:0;line-height:1.2;font-weight:600}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,97,94,.3);transition:border-color .15s,color .15s}
+  a:hover{border-bottom-color:var(--accent)}
+  p{margin:0 0 1rem}
+  p:last-child{margin-bottom:0}
+
+  /* ---------- masthead ---------- */
+  .masthead{background:var(--ink);color:#e9eef4;padding:3.4rem 0 3rem;position:relative;overflow:hidden}
+  .masthead::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:3px;
+    background:linear-gradient(90deg,var(--accent) 0 45%,var(--gold) 45% 100%);
+  }
+  .masthead .kicker{
+    font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+    color:#94a9c2;font-weight:600;margin-bottom:1rem;
+  }
+  .masthead h1{color:#fff;font-size:clamp(2.1rem,5.2vw,3.1rem);font-weight:700;letter-spacing:-.015em}
+  .masthead .standfirst{
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:clamp(1.05rem,2.3vw,1.3rem);
+    line-height:1.5;color:#c3d1e1;margin-top:1rem;max-width:40rem;
+  }
+  .meta{
+    margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-size:.9rem;color:#a9bbd0;
+  }
+  .meta a{color:#e9eef4;border-bottom-color:rgba(255,255,255,.3)}
+  .meta a:hover{border-bottom-color:#fff}
+  .meta span{display:inline-flex;align-items:center;gap:.5rem}
+  .meta .dot{width:4px;height:4px;border-radius:50%;background:var(--accent);flex:none}
+
+  /* ---------- sections ---------- */
+  section{padding:3.4rem 0}
+  section + section{border-top:1px solid var(--rule)}
+  .sec-head{margin-bottom:2rem}
+  .sec-num{
+    font-family:"Source Sans 3",sans-serif;font-size:.7rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent);font-weight:700;display:block;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em}
+  .sec-head .lede{margin-top:.7rem;max-width:44rem;color:var(--muted);font-size:1rem}
+
+  /* ---------- courses ---------- */
+  .courses{display:grid;gap:1.1rem}
+  @media(min-width:48rem){.courses{grid-template-columns:1fr 1fr}}
+  .course{
+    background:var(--card);border:1px solid var(--rule);border-radius:4px;
+    padding:1.5rem 1.6rem;display:flex;flex-direction:column;
+  }
+  .course h3{font-size:1.12rem;letter-spacing:-.005em;margin-bottom:.45rem}
+  .course .fmt{
+    font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700;
+    color:var(--accent);background:var(--accent-soft);
+    display:inline-block;padding:.22rem .55rem;border-radius:3px;margin-bottom:.9rem;align-self:flex-start;
+  }
+  .course p{font-size:.95rem;line-height:1.58}
+  .course .from{
+    margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--rule);
+    font-size:.86rem;color:var(--muted);font-style:italic;line-height:1.5;
+  }
+
+  /* ---------- scope figures ---------- */
+  .figs{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin-bottom:2rem}
+  @media(min-width:34rem){.figs{grid-template-columns:1fr 1fr}}
+  @media(min-width:56rem){.figs{grid-template-columns:repeat(4,1fr)}}
+  .fig{background:var(--card);padding:1.3rem 1.25rem}
+  .fig b{
+    display:block;font-family:"Source Serif 4",Georgia,serif;font-size:1.75rem;
+    color:var(--ink);font-weight:700;line-height:1.1;letter-spacing:-.02em;
+  }
+  .fig span{display:block;font-size:.84rem;color:var(--muted);margin-top:.35rem;line-height:1.4}
+
+  .prose{max-width:46rem}
+  .prose p{margin-bottom:1.1rem}
+
+  /* ---------- awards ---------- */
+  .awards{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+  @media(min-width:52rem){.awards{grid-template-columns:repeat(3,1fr)}}
+  .award{background:var(--gold-soft);padding:1.4rem 1.4rem}
+  .award .yr{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .award h3{font-size:1rem;margin:.45rem 0 .4rem;line-height:1.35}
+  .award p{font-size:.88rem;color:var(--body);line-height:1.5}
+
+  /* ---------- timeline / lists ---------- */
+  .tl{border-top:1px solid var(--rule)}
+  .tl-row{
+    display:grid;gap:.3rem 1.8rem;padding:1.2rem 0;border-bottom:1px solid var(--rule-soft);
+  }
+  @media(min-width:44rem){.tl-row{grid-template-columns:11rem 1fr;gap:0 2rem}}
+  .tl-when{
+    font-size:.84rem;color:var(--muted);font-variant-numeric:tabular-nums;
+    font-weight:600;letter-spacing:.01em;padding-top:.2rem;
+  }
+  .tl-what h3{font-size:1.05rem;margin-bottom:.2rem}
+  .tl-what .where{font-size:.9rem;color:var(--accent);font-weight:600;margin-bottom:.4rem}
+  .tl-what p{font-size:.94rem;line-height:1.55}
+  .tl-row.current .tl-when::after{
+    content:"en activo";display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-top:.25rem;
+  }
+
+  /* ---------- cronograma ---------- */
+  .gantt{border:1px solid var(--rule);border-radius:4px;background:var(--card);padding:1.25rem 1.35rem 1.1rem;margin-bottom:2rem}
+  .gantt h3{
+    font-family:"Source Sans 3",sans-serif;font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;
+    color:var(--muted);font-weight:700;margin-bottom:1rem;
+  }
+  .grow{display:grid;grid-template-columns:5.5rem 1fr;gap:.7rem;align-items:center;margin-bottom:.4rem}
+  @media(min-width:34rem){.grow{grid-template-columns:8rem 1fr;gap:.9rem}}
+  .glabel{font-size:.78rem;font-weight:600;color:var(--ink);text-align:right;line-height:1.25}
+  @media(min-width:34rem){.glabel{font-size:.86rem}}
+  .gtrack{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;height:1.3rem}
+  .gtrack b{background:var(--accent);border-radius:2px;display:block}
+  .gtrack b.part{background:#a8c7c5}
+  .gaxis{display:grid;grid-template-columns:5.5rem 1fr;gap:.7rem;margin-top:.55rem}
+  @media(min-width:34rem){.gaxis{grid-template-columns:8rem 1fr;gap:.9rem}}
+  .gaxis div{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;
+    font-size:.7rem;color:var(--muted);font-variant-numeric:tabular-nums;text-align:center}
+  .glegend{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--rule-soft);
+    display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.78rem;color:var(--muted)}
+  .glegend span{display:inline-flex;align-items:center;gap:.45rem}
+  .glegend i{width:.85rem;height:.6rem;border-radius:2px;flex:none}
+  .glegend i.full{background:var(--accent)}
+  .glegend i.part{background:#a8c7c5}
+
+  /* ---------- work / links ---------- */
+  .works{display:grid;gap:1.1rem}
+  @media(min-width:44rem){.works{grid-template-columns:1fr 1fr}}
+  .work{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:0 4px 4px 0;padding:1.3rem 1.4rem}
+  .work h3{font-size:1.02rem;margin-bottom:.4rem}
+  .work p{font-size:.92rem;line-height:1.55;margin-bottom:.7rem}
+  .work .go{font-size:.86rem;font-weight:600}
+  .work .go + .go{margin-left:1.1rem}
+
+  /* ---------- two-col simple ---------- */
+  .cols{display:grid;gap:2rem}
+  @media(min-width:44rem){.cols{grid-template-columns:1fr 1fr;gap:2.5rem}}
+  .plain{list-style:none;margin:0;padding:0}
+  .plain li{padding:.65rem 0;border-bottom:1px solid var(--rule-soft);font-size:.95rem}
+  .plain li:last-child{border-bottom:0}
+  .plain strong{color:var(--ink);font-weight:600;display:block;font-size:1rem}
+  .plain em{font-style:normal;color:var(--muted);font-size:.86rem}
+
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.3rem}
+  .tag{
+    font-size:.8rem;background:#fff;border:1px solid var(--rule);
+    padding:.28rem .6rem;border-radius:3px;color:var(--ink-soft);
+  }
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--ink);color:#dbe4ee;padding:3rem 0 3.2rem;margin-top:0}
+  .contact h2{color:#fff;font-size:clamp(1.4rem,3vw,1.8rem)}
+  .contact p{color:#b7c6d8;max-width:38rem;margin-top:.8rem}
+  .contact-links{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+  .btn{
+    display:inline-block;padding:.65rem 1.2rem;border-radius:3px;font-weight:600;font-size:.95rem;
+    border:1px solid rgba(255,255,255,.28);color:#fff;border-bottom-width:1px;
+  }
+  .btn:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.45)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:#19504e;border-color:#19504e}
+  footer{padding:1.6rem 0;font-size:.82rem;color:var(--muted);text-align:center;border-top:1px solid var(--rule)}
+
+  @media print{
+    body{background:#fff;font-size:11pt}
+    .masthead,.contact{background:#fff;color:#000}
+    .masthead h1,.contact h2{color:#000}
+    .masthead .standfirst,.contact p,.meta{color:#333}
+    .meta a,.btn{color:#000}
+    section{padding:1.2rem 0;break-inside:avoid}
+    .course,.work,.fig,.award{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="kicker">Perfil docente · Barcelona</div>
+    <h1>Agustin Tondelli</h1>
+    <p class="standfirst">
+      Dirijo un producto de datos de marketing a escala global en Nestlé y di clase entre 2018 y 2023.
+      Quiero volver al aula con lo que gobierno hoy: datos, producto, MarTech, medición y privacidad.
+    </p>
+    <div class="meta">
+      <span><i class="dot"></i> Barcelona, España</span>
+      <span><i class="dot"></i> <a href="mailto:agutondelli@gmail.com">agutondelli@gmail.com</a></span>
+      <span><i class="dot"></i> <a href="https://www.linkedin.com/in/agustin-tondelli" target="_blank" rel="noopener">linkedin.com/in/agustin-tondelli</a></span>
+      <span><i class="dot"></i> Castellano · Inglés · Portugués</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01 — Qué puedo impartir</span>
+      <h2>Seis asignaturas, todas desde la práctica</h2>
+      <p class="lede">
+        Cada una sale de un sistema que he diseñado, comprado, implantado o dirigido en producción.
+        Los formatos son orientativos: se adaptan a máster, postgrado o formación de empresa.
+      </p>
+    </div>
+
+    <div class="courses">
+
+      <article class="course">
+        <h3>Gobierno del dato en la práctica</h3>
+        <span class="fmt">20–30 h · Máster / Postgrado</span>
+        <p>
+          Taxonomías, master data, definiciones compartidas, contratos de datos, calidad,
+          seguridad por filas y catálogo. El curso no discute la teoría del <em>data governance</em>:
+          resuelve el problema real de que doscientos equipos lean el mismo número y signifique lo mismo.
+        </p>
+        <p class="from">Desde el gobierno de un producto de datos que sirve a más de 200 mercados y marcas.</p>
+      </article>
+
+      <article class="course">
+        <h3>Data products y modelos operativos federados</h3>
+        <span class="fmt">20–30 h · Máster / Postgrado</span>
+        <p>
+          Qué convierte un conjunto de tablas en un producto: dueño, contrato, interfaz de consumo,
+          catálogo, ciclo de vida, retirada. Cómo se reparte un dominio de datos empresarial
+          entre equipos sin que nadie quede dueño de todo ni de nada.
+        </p>
+        <p class="from">Desde la propiedad de uno de los 15 productos de datos de una multinacional, operado por un equipo repartido en cinco países y tres continentes.</p>
+      </article>
+
+      <article class="course">
+        <h3>Arquitectura y gestión del stack MarTech</h3>
+        <span class="fmt">15–25 h · Postgrado / Empresa</span>
+        <p>
+          Evaluar proveedores, decidir comprar o construir, negociar y gobernar contratos,
+          integrar plataformas entre sí y sostenerlas en producción. Incluye lo que casi nunca se enseña:
+          comités de arquitectura, seguridad, cumplimiento y el coste real de un stack.
+        </p>
+        <p class="from">Desde la selección, implantación y productización de plataformas de datos de marketing.</p>
+      </article>
+
+      <article class="course">
+        <h3>Medición digital y privacidad</h3>
+        <span class="fmt">20–30 h · Máster / Postgrado</span>
+        <p>
+          Arquitectura de medición de punta a punta: capa de datos, etiquetado, consentimiento,
+          gestión de plataformas de medición y de CMP. Y el marco legal que lo condiciona todo
+          —RGPD, CCPA, CPRA, LGPD— explicado desde la implementación, no desde el papel.
+        </p>
+        <p class="from">Desde tres años como Product Owner, Digital Analytics &amp; Privacy en Nestlé, y 12 años en medición y etiquetado, incluida una migración de CMP sobre 1.600+ sitios web.</p>
+      </article>
+
+      <article class="course">
+        <h3>Visualización de datos</h3>
+        <span class="fmt">15–30 h · Grado / Máster</span>
+        <p>
+          Codificación visual, percepción, elección de gráfico, diseño de cuadros de mando
+          y narrativa con datos. Con taller práctico y crítica de trabajos en clase.
+        </p>
+        <p class="from">Infográfico interactivo publicado y firmado en Mundo Deportivo, máster en Information Design y Visualización de Datos por UPF / Elisava, y docencia de visualización en Nuclio y en el laboratorio de la UOC.</p>
+      </article>
+
+      <article class="course">
+        <h3>Analítica de marketing: de la medición a la decisión</h3>
+        <span class="fmt">15–25 h · Postgrado / Empresa</span>
+        <p>
+          Cómo se construye el camino desde el dato bruto hasta una decisión de inversión:
+          modelos de atribución, modelos de mix de medios, eficiencia de la inversión
+          y cómo se defiende un número delante de un comité que aprueba presupuesto.
+        </p>
+        <p class="from">Desde la presentación de resultados en comités de dirección y de aprobación de inversión.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02 — Práctica profesional</span>
+      <h2>El aula se nutre de lo que gestiono ahora</h2>
+      <p class="lede">
+        No vengo de la consultoría ni de la docencia a tiempo completo. Dirijo sistemas en producción,
+        con presupuesto, equipo y consecuencias, y eso es lo que llevo a clase.
+      </p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><b>200+</b><span>mercados y marcas servidos</span></div>
+      <div class="fig"><b>30 M CHF</b><span>presupuesto del producto</span></div>
+      <div class="fig"><b>54</b><span>personas: 5 reportes directos que lideran equipos, 49 distribuidas en 5 países</span></div>
+      <div class="fig"><b>12 años</b><span>en medición, etiquetado y consentimiento</span></div>
+    </div>
+
+    <div class="prose">
+      <p>
+        <strong>Nestlé — Senior Product Owner | MDFA Lead (2023 – actualidad).</strong>
+        Owner del producto de datos de marketing —Marketing Data Foundation &amp; Analytics—, uno de
+        los quince productos de datos empresariales de la compañía. Soy responsable de
+        todo su ciclo de vida: arquitectura, ingesta, modelo de datos, catálogo, calidad, seguridad,
+        cumplimiento, contratos con proveedores y adopción en los mercados. Dirijo cinco personas
+        que lideran sus propios equipos, más una red de 49 colaboradores repartidos entre India,
+        Filipinas, Reino Unido, Portugal y España, y presento en comités de dirección, revisiones
+        de negocio y comités de aprobación de presupuesto.
+      </p>
+      <p>
+        <strong>Nestlé — Product Owner, Digital Analytics &amp; Privacy (2020 – 2023).</strong>
+        Propietario de las plataformas de medición y gestión de etiquetas sobre más de 1.600 sitios web,
+        y del lado de <em>tracking</em> de la migración de la plataforma de consentimiento, trabajando
+        codo a codo con el responsable del CMP y con el <em>Privacy lead</em>. Hoy mi producto actual
+        ingiere los datos de aquel patrimonio, lo que me da la vista completa de los dos extremos.
+      </p>
+      <p>
+        <strong>Antes.</strong> Head of Digital &amp; Business Intelligence en Grupo Godó,
+        Senior Business Intelligence Expert en La Nación, y cinco posiciones sucesivas
+        en Havas Media entre medios, analítica y datos.
+      </p>
+      <div class="tags">
+        <span class="tag">Snowflake</span><span class="tag">Azure</span><span class="tag">Microsoft Purview</span>
+        <span class="tag">Google Cloud</span><span class="tag">Google Marketing Platform</span><span class="tag">Adverity</span>
+        <span class="tag">Claravine</span><span class="tag">Redmill</span><span class="tag">Salesforce</span>
+        <span class="tag">ServiceNow</span><span class="tag">Power BI</span><span class="tag">Tableau</span>
+        <span class="tag">Wrike</span><span class="tag">Azure DevOps</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03 — Reconocimientos</span>
+      <h2>Tres premios internacionales de la industria</h2>
+    </div>
+    <div class="awards">
+      <article class="award">
+        <div class="yr">I-COM 2026 · 1.er puesto</div>
+        <h3>Data Creativity Awards — categoría Organisation-Centric</h3>
+        <p>Transformación de negocio impulsada por datos e IA.</p>
+      </article>
+      <article class="award">
+        <div class="yr">DataIQ 2025 · Ganador</div>
+        <h3>Best Cross-Border Data &amp; AI Collaboration</h3>
+        <p>Colaboración de datos e IA entre mercados.</p>
+      </article>
+      <article class="award">
+        <div class="yr">DataIQ 2025 · Ganador</div>
+        <h3>Data-Driven &amp; AI-Enabled Brand of the Year</h3>
+        <p>Marca del año por su uso de datos e inteligencia artificial.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04 — Experiencia docente</span>
+      <h2>Cinco instituciones, entre 2018 y 2023</h2>
+      <p class="lede">
+        Grado, máster y postgrado, presencial y en línea, en España y en Argentina.
+        En tres de ellas fui titular de la asignatura completa.
+      </p>
+    </div>
+
+    <div class="gantt">
+      <h3>Seis años seguidos, y tres de ellos con dos programas en paralelo</h3>
+      <div class="grow">
+        <span class="glabel">UOC</span>
+        <div class="gtrack"><b class="part" style="grid-column:4 / span 3"></b></div>
+      </div>
+      <div class="grow">
+        <span class="glabel">INSA</span>
+        <div class="gtrack"><b style="grid-column:4 / span 2"></b></div>
+      </div>
+      <div class="grow">
+        <span class="glabel">Nuclio</span>
+        <div class="gtrack"><b class="part" style="grid-column:3 / span 1"></b></div>
+      </div>
+      <div class="grow">
+        <span class="glabel">NEOLAND</span>
+        <div class="gtrack"><b style="grid-column:2 / span 2"></b></div>
+      </div>
+      <div class="grow">
+        <span class="glabel">UCA Buenos Aires</span>
+        <div class="gtrack"><b style="grid-column:1 / span 1"></b></div>
+      </div>
+      <div class="gaxis">
+        <span></span>
+        <div><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span></div>
+      </div>
+      <div class="glegend">
+        <span><i class="full"></i> Titular de la asignatura completa</span>
+        <span><i class="part"></i> Módulos o profesor adjunto</span>
+      </div>
+    </div>
+
+    <div class="tl">
+      <div class="tl-row">
+        <div class="tl-when">2021 – 2023</div>
+        <div class="tl-what">
+          <h3>Profesor adjunto — Laboratorio de visualización</h3>
+          <div class="where">Universitat Oberta de Catalunya (UOC)</div>
+          <p>Apoyo y consultoría en visualización de datos a estudiantes de Informática, en entorno virtual: seguimiento de sus trabajos y retorno sobre sus decisiones de diseño.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">2021 – 2022</div>
+        <div class="tl-what">
+          <h3>Análisis de datos</h3>
+          <div class="where">INSA Business School</div>
+          <p>Fundamentos de análisis de datos aplicados a negocio para alumnado de escuela de empresa.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">2020</div>
+        <div class="tl-what">
+          <h3>Big Data y visualización de datos</h3>
+          <div class="where">Nuclio Digital School</div>
+          <p>Tres módulos del programa intensivo, orientado a perfiles profesionales en reconversión hacia datos.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">2019 – 2020</div>
+        <div class="tl-what">
+          <h3>Datos y analítica</h3>
+          <div class="where">NEOLAND</div>
+          <p>Formación práctica en analítica digital y tratamiento de datos.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">2018</div>
+        <div class="tl-what">
+          <h3>Marketing digital — «Posicionamiento web y métricas»</h3>
+          <div class="where">Pontificia Universidad Católica Argentina, Buenos Aires</div>
+          <p>Asignatura de posicionamiento web y medición dentro del programa de marketing digital.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05 — Método y dirección de proyectos</span>
+      <h2>Cómo trabajo, y qué puedo dirigir</h2>
+      <p class="lede">
+        Además de impartir asignaturas, puedo dirigir trabajos de fin de máster
+        y módulos basados en proyectos.
+      </p>
+    </div>
+
+    <div class="prose">
+      <p>
+        <strong>Dirección de trabajos finales.</strong> Mi trabajo consiste en llevar productos de datos
+        desde una necesidad difusa hasta algo que funciona en producción y que alguien usa: acordar el
+        alcance, pactar el contrato con quien lo va a consumir, construirlo, medirlo y retirarlo cuando
+        toca. Es el mismo recorrido que hace un alumno en un TFM, a otra escala. Puedo dirigir trabajos
+        sobre gobierno del dato, productos de datos, arquitectura de plataformas, medición y privacidad,
+        o visualización.
+      </p>
+      <p>
+        <strong>Módulos por proyectos.</strong> Prefiero evaluar sobre un entregable real antes que sobre
+        un examen. Acompañé y critiqué trabajos de alumnado en la UOC entre 2021 y 2023, y en mi trabajo reviso
+        entregas y defiendo decisiones técnicas delante de comités de dirección y de aprobación de
+        presupuesto. La crítica estructurada de un trabajo ajeno es, en los dos casos, la misma habilidad.
+      </p>
+      <p>
+        <strong>Y sigo construyendo cosas pequeñas.</strong> Dirijo un equipo de más de cincuenta personas,
+        pero no he dejado de montar herramientas con mis propias manos. Lo hago porque un sistema
+        pequeño se puede recorrer completo delante de un alumno: la fuente, el modelo, la interfaz
+        y el resultado.
+      </p>
+    </div>
+
+    <div class="works" style="margin-top:1.8rem">
+      <article class="work">
+        <h3>Calculadora de masas</h3>
+        <p>
+          Calcula recetas de panificación en porcentaje de panadero: cada ingrediente expresado
+          respecto al peso de la harina en lugar de en cantidades fijas, de modo que la receta
+          sigue siendo válida al cambiar de escala. Guarda recetas y está en castellano, italiano
+          e inglés. En clase es el ejemplo más limpio que tengo para explicar por qué se modela
+          en ratios y no en valores absolutos: es la misma razón por la que un indicador de
+          negocio se define como porcentaje.
+        </p>
+        <a class="go" href="https://agu-tondelli.github.io/calculadora-masas/" target="_blank" rel="noopener">Abrir la calculadora →</a>
+      </article>
+      <article class="work">
+        <h3>Cena</h3>
+        <p>
+          Aplicación web que usan las familias de un colegio para planificar las cenas de la
+          semana, partiendo del menú del comedor escolar. De una misma fuente deriva tres vistas
+          —la semana, la lista del súper y el modo cocina— y escala las cantidades según sean dos
+          o seis comensales. La publicación de cada semana está automatizada: no la toco.
+          Un producto de datos pequeño y completo — una fuente, un modelo, tres interfaces de
+          consumo, un proceso programado y usuarios reales. En castellano y catalán.
+        </p>
+        <a class="go" href="https://agu-tondelli.github.io/Cena/" target="_blank" rel="noopener">Abrir Cena →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">06 — Investigación</span>
+      <h2>Investigación y publicaciones</h2>
+    </div>
+    <div class="cols">
+      <div>
+        <ul class="plain">
+          <li>
+            <strong>Marketing digital y protección de datos personales en la era del Big Data en Latinoamérica</strong>
+            <em>Proyecto de investigación · Universidad Argentina de la Empresa (UADE) · 2018 – 2020</em>
+          </li>
+          <li>
+            <strong>La importancia de un gobierno abierto y su impacto en el marketing digital</strong>
+            <em>Ponencia · XV Congreso Internacional sobre Tecnología, Conocimiento y Sociedad · CosmoCaixa, Barcelona</em>
+          </li>
+        </ul>
+      </div>
+      <div class="prose">
+        <p style="font-size:.95rem">
+          La línea de investigación coincide con la asignatura que más me interesa dar: el punto exacto
+          donde la medición digital choca con la protección de datos. Es un tema que lleva seis años
+          cambiando de normativa y de tecnología, y que casi ningún programa enseña desde quien lo ha
+          tenido que implementar.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">07 — Trabajo público</span>
+      <h2>Material que uso en clase</h2>
+      <p class="lede">Trabajo propio, publicado y consultable, que sirve de caso práctico y de ejemplo de método.</p>
+    </div>
+    <div class="works">
+      <article class="work">
+        <h3>Fichas técnicas · CILFA</h3>
+        <p>
+          Ocho años de colaboración continuada con la Cámara Industrial de Laboratorios Farmacéuticos
+          Argentinos: análisis y visualización de datos del sector farmacéutico, publicados periódicamente.
+          Caso útil para enseñar visualización aplicada a un sector regulado y a un público no técnico.
+        </p>
+        <a class="go" href="https://www.cilfa.org.ar/wp1/fichas-tecnicas/" target="_blank" rel="noopener">Ver las fichas →</a>
+      </article>
+      <article class="work">
+        <h3>Iron Viz — «The Dream That Would Not Die»</h3>
+        <p>
+          Pieza de visualización narrativa sobre la construcción de la Sagrada Família,
+          desarrollada en Tableau Public con maquetación propia en HTML y D3.
+          Sirve para explicar estructura narrativa y decisiones de diseño.
+        </p>
+        <a class="go" href="https://public.tableau.com/app/profile/agustin.tondelli" target="_blank" rel="noopener">Ver en Tableau Public →</a>
+      </article>
+      <article class="work">
+        <h3>«Las faltas de Messi, al detalle» — Mundo Deportivo</h3>
+        <p>
+          Infográfico interactivo publicado por Mundo Deportivo en diciembre de 2019 y firmado
+          por mí como autor: todos los goles de falta de Messi con el FC Barcelona y con la
+          selección argentina. Sirve de ejemplo para hablar de audiencia, porque exige el rigor
+          de un cuadro de mando para el lector de un diario deportivo.
+        </p>
+        <a class="go" href="https://www.mundodeportivo.com/futbol/fc-barcelona/listado-goles-falta-leo-messi-fc-barcelona-seleccion-argentina.html" target="_blank" rel="noopener">Ver el infográfico →</a>
+        <a class="go" href="https://www.mundodeportivo.com/autor/agustin-tondelli.html" target="_blank" rel="noopener">Página de autor →</a>
+      </article>
+      <article class="work">
+        <h3>Publicación profesional continuada</h3>
+        <p>
+          Escribo con regularidad sobre producto de datos, gobierno del dato y medición
+          en LinkedIn, donde mantengo la conversación con la comunidad profesional del sector.
+        </p>
+        <a class="go" href="https://www.linkedin.com/in/agustin-tondelli" target="_blank" rel="noopener">Ver el perfil →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">08 — Formación</span>
+      <h2>Formación académica</h2>
+    </div>
+    <div class="cols">
+      <ul class="plain">
+        <li>
+          <strong>Executive MBA</strong>
+          <em>EAE Business School</em>
+        </li>
+        <li>
+          <strong>Máster en Information Design y Visualización de Datos</strong>
+          <em>Universitat Pompeu Fabra / Elisava</em>
+        </li>
+        <li>
+          <strong>Licenciatura en Marketing</strong>
+          <em>Universidad Argentina de la Empresa (UADE)</em>
+        </li>
+      </ul>
+      <ul class="plain">
+        <li>
+          <strong>Castellano</strong>
+          <em>Lengua materna</em>
+        </li>
+        <li>
+          <strong>Inglés</strong>
+          <em>Nivel profesional — docencia y presentaciones</em>
+        </li>
+        <li>
+          <strong>Portugués</strong>
+          <em>Nivel inicial</em>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2>Disponibilidad</h2>
+    <p>
+      Dejé la docencia en 2023: compatibilizarla con un puesto a tiempo completo en una
+      multinacional y dos hijos pequeños dejó de ser sostenible. Ahora que han crecido vuelvo,
+      y vuelvo sabiendo con precisión cuánto puedo comprometer y cumplir.
+    </p>
+    <p>
+      Busco una vinculación compatible con mi actividad profesional a tiempo completo:
+      profesor asociado, docencia en programas de máster y postgrado, dirección de trabajos
+      de fin de máster, o formación de empresa, en Barcelona o en línea.
+    </p>
+    <p>
+      El formato se ajusta a lo que al programa le haga falta: una asignatura completa, un
+      módulo suelto, la dirección de trabajos finales o una sesión dentro de un ciclo de
+      expertos. Puedo preparar el programa detallado de cualquiera de las asignaturas de esta
+      página para que lo valore quien dirija el máster.
+    </p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:agutondelli@gmail.com">agutondelli@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/agustin-tondelli" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Agustin Tondelli · Barcelona · Perfil docente</div>
+</footer>
+
+</body>
+</html>
